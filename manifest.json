@@ -1,0 +1,13 @@
+{
+  "name": "ibrahem",
+  "short_name": "ibrahem",
+  "description": "أدوات بث TikTok المجانية",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080E10",
+  "theme_color": "#E02519",
+  "icons": [
+    { "src": "/ibrahem-logo.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/ibrahem-logo.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
